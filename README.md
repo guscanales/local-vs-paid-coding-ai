@@ -1,3 +1,5 @@
+> **This repository moved.** It now lives in [youtube-demos/local-vs-paid-coding-ai](https://github.com/guscanales/youtube-demos/tree/main/local-vs-paid-coding-ai), together with every other demo from the channel. This copy is archived and will not be updated.
+
 # Free local model vs paid coding AI
 
 The test harness and every result from the video *Can a free open model replace a paid coding AI?*
